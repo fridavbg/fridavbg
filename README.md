@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-Fullstack engineer, major bookworm, and hiking enthusiast. I work across JavaScript, PHP, and Python — building everything from React frontends to Node.js backends. I care about performance, accessibility, and code that's actually maintainable.
+Fullstack engineer, major bookworm, and hiking enthusiast. I work across JavaScript, PHP, and Python. I care about performance, accessibility, and code that's actually maintainable.
 
 🔭 &nbsp;I'm currently working on **Reelbox** — a web app that solves Instagram's API gap by letting you upload your saved posts and tag, filter, and find them—I'm architecting the full stack with passwordless auth and transaction-safe re-imports, shipping soon. **  
 🌱 &nbsp;I'm currently learning **Learning to build AI features that serve a purpose — not just because it's trendy, but because thoughtful AI will be essential infrastructure in the future.**  
